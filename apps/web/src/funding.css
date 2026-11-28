@@ -1,0 +1,14 @@
+.funding { display: grid; gap: 1.25rem; }
+.funding-field { display: grid; gap: .4rem; margin-block: .6rem; }
+.funding-form fieldset { border: 0; padding: 0; display: grid; gap: .7rem; min-width: 0; }
+.funding-form { margin-block: 1rem; padding-block: .5rem; border-block-start: 1px solid var(--border, #cbd5e1); }
+.funding input:user-invalid { border: 2px solid #b42318; }
+.funding :is(input,select,button,summary):focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+.funding-summary { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,12rem),1fr)); gap: 1rem; }
+.funding-summary dd { margin: .4rem 0; font-weight: 700; }
+.funding-table { overflow-x: auto; }
+.funding table { width: 100%; border-collapse: collapse; }
+.funding :is(th,td) { padding: .75rem; text-align: start; border-block-end: 1px solid #cbd5e1; overflow-wrap: anywhere; }
+.funding small { display: block; }
+.funding nav { margin-block: 1rem; }
+.funding p[role=alert] { color: #991b1b; }

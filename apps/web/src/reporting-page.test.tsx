@@ -1,0 +1,31 @@
+import {renderToStaticMarkup} from "react-dom/server";
+import {QueryClient,QueryClientProvider} from "@tanstack/react-query";
+import {describe,it,expect} from "vitest";
+import {readFileSync} from "node:fs";
+import {ReportingPage,ReportTable,ReportMetrics,formatReportValue,reportInitialDates,reportPeriodError,reportingError} from "./reporting-page";
+import {canReadReport,type CoreReport} from "@novo/contracts/reporting";
+import {ApiError,type Session} from "./api";
+import {protectedQueryKey} from "./session-cache";
+const session=(role:string):Session=>({user:{id:"synthetic",name:"Synthetic",email:"fake@example.test",role,tenantId:"tenant-a"},tenant:{id:"tenant-a",name:"Synthetic",slug:"synthetic"},csrfToken:"synthetic"});
+const report:CoreReport={unit:"FUNDING",from:"2026-10-31T17:00:00.000Z",to:"2026-11-30T17:00:00.000Z",timezone:"Asia/Jakarta",generatedAt:"2026-11-20T00:00:00Z",consistency:"READ_ONLY_REPEATABLE_READ",reconciliation:"NO_FLAGS",page:1,pageSize:25,total:1,metrics:[{key:"opening",label:"Saldo ledger awal",value:"100.25",kind:"MONEY",basis:"Sebelum mulai"},{key:"credits",label:"Kredit ledger",value:"50.00",kind:"MONEY",basis:"Mutasi periode"}],notes:["Dana titipan bukan revenue. Jangan menjumlahkan lintas domain."],rows:[{id:"synthetic",reference:"SYN-001",occurredAt:"2026-11-01T00:00:00Z",event:"DEPOSIT",amount:"50.00",cost:null,quantity:null,method:null,detail:"<script>unsafe</script>"}]};
+function page(role:string){const client=new QueryClient();const html=renderToStaticMarkup(<QueryClientProvider client={client}><ReportingPage session={session(role)}/></QueryClientProvider>);client.clear();return html;}
+describe("Reporting frontend contracts",()=>{
+it("renders real report filters, not fabricated financial data",()=>{const html=page("OWNER");expect(html).toContain("Filter laporan");expect(html).toContain('type="date"');expect(html).toContain("tidak termasuk");expect(html).toContain("Belum ada hasil transaksi yang dimuat");expect(html).not.toContain("<dd>");});
+it.each(["CASHIER","VIEWER"])("denies %s access without a query result",role=>expect(page(role)).toContain("tidak memiliki akses"));
+it("analyst receives activity-only choices without Store HPP",()=>{const html=page("ANALYST");expect(html).toContain('value="ACTIVITY"');expect(html).not.toContain('value="STORE"');expect(html).not.toContain('value="FUNDING"');});
+it("preserves module-specific sensitive report permissions",()=>{expect(canReadReport("CHAIRMAN","STORE")).toBe(false);expect(canReadReport("AUDITOR","SHUTTLE")).toBe(false);expect(canReadReport("CATERING_MANAGER","CATERING")).toBe(true);expect(canReadReport("CATERING_MANAGER","FUNDING")).toBe(false);});
+it("initial date defaults follow WIB at UTC day/month boundary",()=>{expect(reportInitialDates(new Date("2026-10-31T18:00:00Z"))).toEqual({from:"2026-11-01",to:"2026-11-02"});});
+it.each([["", "2026-12-01"],["2026-12-01","2026-11-01"],["2026-02-30","2026-03-02"],["2025-01-01","2026-12-01"]])("validates period %s to %s",(a,b)=>expect(reportPeriodError(a,b)).not.toBe(""));
+it("accepts valid half-open local period",()=>expect(reportPeriodError("2026-11-01","2026-12-01")).toBe(""));
+it("renders exact large/signed financial values without Number rounding",()=>{expect(formatReportValue("9999999999999999.99","MONEY")).toBe("Rp\u00a09.999.999.999.999.999,99");expect(formatReportValue("-0.05","MONEY")).toBe("-Rp\u00a00,05");expect(formatReportValue("10000000000000000000","COUNT")).toBe("10.000.000.000.000.000.000");});
+it("never renders missing cost as zero",()=>expect(formatReportValue(null,"MONEY")).toContain("Tidak tersedia"));
+it("renders basis, source limitations and no cross-unit grand revenue",()=>{const html=renderToStaticMarkup(<ReportMetrics report={report}/>);expect(html).toContain("Sebelum mulai");expect(html).toContain("Dana titipan bukan revenue");expect(html).toContain("tidak dijumlahkan");expect(html).toContain("bukan bukti audit");});
+it("reconciliation warning is accessible and unknown metrics visible",()=>{const html=renderToStaticMarkup(<ReportMetrics report={{...report,reconciliation:"REVIEW",metrics:[{...report.metrics[0]!,value:null}]}}/>);expect(html).toContain('role="alert"');expect(html).toContain("Perlu rekonsiliasi");expect(html).toContain("Tidak tersedia");});
+it("uses semantic table, row headers and labelled keyboard scroll region",()=>{const html=renderToStaticMarkup(<ReportTable report={report}/>);expect(html).toContain('tabindex="0"');expect(html).toContain('role="region"');expect(html).toContain("aria-labelledby");expect(html).toContain("<caption");expect(html).toContain('scope="col"');expect(html).toContain('scope="row"');expect(html).not.toContain("<script>");expect(html).toContain("&lt;script&gt;");});
+it("does not show financial columns in activity-only view",()=>{const html=renderToStaticMarkup(<ReportTable report={{...report,unit:"ACTIVITY"}}/>);expect(html).not.toContain("Nilai event");expect(html).not.toContain("HPP");});
+it("labels Catering consumer gross distinctly",()=>expect(renderToStaticMarkup(<ReportTable report={{...report,unit:"CATERING"}}/>)).toContain("Nilai layanan konsumen"));
+it("empty interval does not imply all historical balances are zero",()=>{const html=renderToStaticMarkup(<ReportTable report={{...report,rows:[],total:0}}/>);expect(html).toContain("Posisi saldo masih dapat memuat transaksi sebelum periode");});
+it("keeps arbitrary SQL/secret errors private",()=>{expect(reportingError(new Error("private credential"))).not.toContain("credential");expect(reportingError(new ApiError(503,"Laporan belum siap"))).toBe("Laporan belum siap");});
+it("keys report cache by filters and principal, not tenant alone",()=>expect(protectedQueryKey("reporting",session("OWNER"),"STORE:2026-11")).not.toEqual(protectedQueryKey("reporting",session("AUDITOR"),"STORE:2026-11")));
+it("actual /reports navigation preserves mobile disclosure state",()=>{const app=readFileSync(new URL("./App.tsx",import.meta.url),"utf8");expect(app).toContain('<Route path="/reports"');expect(app).toContain('["/reports", "Laporan"');expect(app).toContain('aria-expanded={open}');});
+});

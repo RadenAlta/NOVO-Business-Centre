@@ -1,0 +1,8 @@
+.attachment-panel { padding: 1rem; margin-block: 1rem; border: 1px solid #cbd5e1; border-radius: .5rem; }
+.attachment-list { list-style: none; padding: 0; display: grid; gap: 1rem; }
+.attachment-list li { overflow-wrap: anywhere; border-block-end: 1px solid #cbd5e1; padding-block-end: .8rem; }
+.attachment-picker label { display: grid; gap: .4rem; }
+.attachment-pager { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block: .8rem; }
+.attachment-panel input[type=file] { max-inline-size: 100%; }
+:is(.attachment-panel,.attachment-picker) :is(input,select,button):focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+.attachment-panel input:user-invalid { border: 2px solid #b42318; }

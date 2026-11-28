@@ -1,0 +1,811 @@
+{
+  "checkpoint": "CP1-B2B-07E2E",
+  "reviewStatus": "PROPOSED ONLY — NOT APPLIED OR APPROVED FOR EXECUTION",
+  "head": "7120b5180a9aa1992676b84b87acdfeb7b12a39b",
+  "branch": "codex/continue-04l-from-backup",
+  "worktree": [
+    {
+      "path": "apps/api/prisma/schema.prisma",
+      "state": " M",
+      "sha256": "8FAB9849397CF23D22BD640A997245EF9175807A4930C1E191EBEED192FF27D6"
+    },
+    {
+      "path": "apps/api/src/app.ts",
+      "state": " M",
+      "sha256": "57A79968D1FA9AA36D97AD8D0D4BD70A5FC4A5CBBEDFC415D570FB0C2A32F8F4"
+    },
+    {
+      "path": "apps/api/src/e2e-fixture.ts",
+      "state": " M",
+      "sha256": "C5330187FD5A22EC280B8E65DA4F0CF00DA0B2A721AC1D1AC21A5FD259D71AF6"
+    },
+    {
+      "path": "apps/api/src/security.integration.test.ts",
+      "state": " M",
+      "sha256": "B532FEEFF34A199E2C12C41136339F73B060D433D7A7F365FA1873D165AB18A4"
+    },
+    {
+      "path": "apps/api/src/server.ts",
+      "state": " M",
+      "sha256": "C8A1E2573C4F9967AD2796B02DBCA0F30BF265274196E34304003B44DF6B1DFE"
+    },
+    {
+      "path": "apps/web/src/App.tsx",
+      "state": " M",
+      "sha256": "CDA47234FB39F22A10046DB5C8745B2CC9D9909B2CD8D0742DD674B1E1AAF73A"
+    },
+    {
+      "path": "docs/API-CONTRACT.md",
+      "state": " M",
+      "sha256": "E9D2D2359881A5DA2C4CEAA97A9D5DAA1FDADBA7777E9FD193CED07818B55E3A"
+    },
+    {
+      "path": "docs/CODEX_HANDOFF.md",
+      "state": " M",
+      "sha256": "5FD8D60105563C7766E7485058DAA5596C1025DBDB431A2F8BA1DAB8D89EB0D4"
+    },
+    {
+      "path": "docs/IMPLEMENTATION_STATUS.md",
+      "state": " M",
+      "sha256": "63C1DAE759106172CCBD940DB9D2F7DA5A6934AE6791214890E10F86992EDE9E"
+    },
+    {
+      "path": "docs/NOVO-PRD-COVERAGE.md",
+      "state": " M",
+      "sha256": "D8C284E8324FDE0CFA163FFFF039466A94C306866510C11FC461A2E42B76E27A"
+    },
+    {
+      "path": "docs/QUEST-TRACEABILITY.md",
+      "state": " M",
+      "sha256": "E7AFD6EAE674E1E909017178731C177B9C018638CDB34874B54DD9A28DAE3C98"
+    },
+    {
+      "path": "e2e/shuttle-finance-journey.spec.ts",
+      "state": " M",
+      "sha256": "05672FA7975F1FEDBC9BBF997836371BA120FC41138CD57C1677BD05B02D6849"
+    },
+    {
+      "path": "packages/contracts/package.json",
+      "state": " M",
+      "sha256": "F592EE6F467B3F9E63B4D70067CFC4370513D4DE7369CE8034DE3C676D34FDE5"
+    },
+    {
+      "path": "scripts/test-f4-real-e2e.ps1",
+      "state": " M",
+      "sha256": "FA1F74EDCC1555C0375F7592832E81D70D160E2B0D447741A0EFFBD0B71E5056"
+    },
+    {
+      "path": "scripts/test-shuttle-e2e.ps1",
+      "state": " M",
+      "sha256": "23DB693599D1CCB80E7F8183D7D97B463BF6EFD4A52653B375741D9A4985D685"
+    },
+    {
+      "path": "services/ml/app/activity_training.py",
+      "state": " M",
+      "sha256": "B75873B838119137837E1F20DCA4FD34D24D99AF78EF13019B7A6F256744990B"
+    },
+    {
+      "path": "services/ml/tests/test_activity_training.py",
+      "state": " M",
+      "sha256": "5B279BB2E9D610DE162EE516AC9F9824258AFB574EB072FCA2BDA50C69E64E6B"
+    },
+    {
+      "path": "apps/api/prisma/migrations/202611170012_operational_activities/migration.sql",
+      "state": "??",
+      "sha256": "A88A97C044062D34E92CA83A340ED6A4F2A75BE77985FC2BC5212E54DAE57BF4"
+    },
+    {
+      "path": "apps/api/src/activity-concurrency.test.ts",
+      "state": "??",
+      "sha256": "5C36CDA3C896A683146053B58DA0B35DFD8052C005AEF28BF3095C141AB6C33A"
+    },
+    {
+      "path": "apps/api/src/activity-qa.integration.test.ts",
+      "state": "??",
+      "sha256": "9710C6497A17FD65A6464452D3A5CC6012CF2A9AD5427938C6C87433FF7F53F9"
+    },
+    {
+      "path": "apps/api/src/activity-qa.test.ts",
+      "state": "??",
+      "sha256": "5F8B4471009067DE2A8EF6AD81CFF3AD500D2EA76EBFA08F1A81C60F94BDD5D8"
+    },
+    {
+      "path": "apps/api/src/activity-qa.ts",
+      "state": "??",
+      "sha256": "A7BCA9C0793FF5CE480AC2BAE5C2AFF27094DFE054DFFA42AE6A3C2F7A1DBCD6"
+    },
+    {
+      "path": "apps/api/src/activity.test.ts",
+      "state": "??",
+      "sha256": "7361A7FB7048F8E6DC2765B8743287483EBDA36F03CB2B33159BABBAC10AE8AC"
+    },
+    {
+      "path": "apps/api/src/activity.ts",
+      "state": "??",
+      "sha256": "CF11EBD41794F5D68C0ACD375841EF2504CFCF8A20F653DA22177F4972378A23"
+    },
+    {
+      "path": "apps/api/src/e2e-fixture.test.ts",
+      "state": "??",
+      "sha256": "3578B5B30D192C3C6B5AAB1070F51E8F9FA6F0CC79597B0FEA75A0FC17A7E91E"
+    },
+    {
+      "path": "apps/web/src/activity-history-page.tsx",
+      "state": "??",
+      "sha256": "79D4D7513073A19596A5837043C1B6F221B0F46F45D49AAAAD189C6D0235F126"
+    },
+    {
+      "path": "docs/CP1-B2B-07A.md",
+      "state": "??",
+      "sha256": "1D0E3AB89A62A3A03FCE52A4CD570C5E40A54486E2AD3CD1DBF63B9F2A282929"
+    },
+    {
+      "path": "docs/CP1-B2B-07B.md",
+      "state": "??",
+      "sha256": "AF4AC6F94FAFC86E72959F2DDBB252DF75AAE90BED50A88A8CCB7E3E6DACBF67"
+    },
+    {
+      "path": "docs/CP1-B2B-07B_manifest.json",
+      "state": "??",
+      "sha256": "F1A7B408C2C7EA9A7625FD9AED7BDD99DBF9BC0F07A0AA9B3645AEB1B2469145"
+    },
+    {
+      "path": "docs/CP1-B2B-07C1_manifest.json",
+      "state": "??",
+      "sha256": "8D0513669BF10AB11E1ED7EF8F06CEACED23021658EEEC1060C0FB2B7E0DB920"
+    },
+    {
+      "path": "e2e/activity-history.qa.spec.ts",
+      "state": "??",
+      "sha256": "BE750C712A97CDA92864CB1D27BC46576E5D25672E499F79E263093E0E60DEF8"
+    },
+    {
+      "path": "packages/contracts/src/activity.ts",
+      "state": "??",
+      "sha256": "3166F9247F283D6C0CB6BB3AD4C40D0358E4B20EB1E8458B4E4247E7E88112FE"
+    },
+    {
+      "path": "scripts/acceptance-preflight.ps1",
+      "state": "??",
+      "sha256": "280BF08F178CD0A5D11DC30D0B430090B66858B465B353B63079AC21DBBBBF3E"
+    },
+    {
+      "path": "scripts/assert-activity-integration-result.ps1",
+      "state": "??",
+      "sha256": "5EF1BC6F561B000628CA926B3A5CC2A797D65E9B3BC878F0EBD82952A165888B"
+    },
+    {
+      "path": "scripts/prepare-activity-qa.ps1",
+      "state": "??",
+      "sha256": "62E4509C7359547A842A5D3499340E447DFDE14C6BDEA6AB501F7EC4BB6B2ADF"
+    },
+    {
+      "path": "scripts/test-acceptance-failure.ps1",
+      "state": "??",
+      "sha256": "1581444D79A4BAF5CC5879333C99DF7BE52B644CE2246B4870DC7F37FC9E8EA8"
+    },
+    {
+      "path": "scripts/test-activity-evidence-guard.ps1",
+      "state": "??",
+      "sha256": "CEFBB177854514378D50A446BB3EB719CFA291B515B816DD9CE85358864F70F7"
+    },
+    {
+      "path": "scripts/test-activity-qa-operator.ps1",
+      "state": "??",
+      "sha256": "84C3E3E4940070C9CB096751DB4B28495DF0671521078EC44BECAEF8610E10BC"
+    },
+    {
+      "path": "docs/CP1-B2B-07D1_manifest.json",
+      "state": "??",
+      "sha256": "3E6812CF9EAEE4397856187E75D4D0093DABF76B4309F6CBEF8ACC81A582EEE2"
+    },
+    {
+      "path": "docs/CP1-B2B-07D3C_manifest.json",
+      "state": "??",
+      "sha256": "BA1F4D3512757EDA08B37D9142C2D305A3EF9D1385D7D9575E56CE3B735ECF9E"
+    },
+    {
+      "path": "docs/CP1-B2B-07D4C_manifest.json",
+      "state": "??",
+      "sha256": "FD39DBA5A5F6456338554ECBD0A7730D9913FA7786D3EDE150A7BECBBBEFAE96"
+    },
+    {
+      "path": "e2e/activity-browser.07e1.inventory.json",
+      "state": "??",
+      "sha256": "EB03412726C4C5D4F8A07FEDCF00BA7ED183089CF23150C3A290C0B47FB25510"
+    },
+    {
+      "path": "e2e/activity-browser.07e1.spec.ts",
+      "state": "??",
+      "sha256": "28315F7013AA84E96FD649B9F220FB8C0D8333600786EAA73376A2F424711232"
+    },
+    {
+      "path": "playwright.activity.07e1.config.ts",
+      "state": "??",
+      "sha256": "12CE2EB98B8BB876D540525CE47D7F9B0E0BA5D624E41F0FCEE3961AD928AFFB"
+    },
+    {
+      "path": "scripts/activity-browser-result.mjs",
+      "state": "??",
+      "sha256": "B3A2621FE8359721714E14BC4C5FBECCAE977A1CDAEDFAF594EF4242093850AF"
+    },
+    {
+      "path": "scripts/prepare-activity-browser.ps1",
+      "state": "??",
+      "sha256": "E8F2F70289D916FD4D8B0AABFD8591D41FE343C14E478DDF0177BA21B08B0541"
+    },
+    {
+      "path": "scripts/test-activity-browser-guard.ps1",
+      "state": "??",
+      "sha256": "8FBE839FD24AA5C51C2716AA6A630C16361094E7DCA76C19E858AD5A62B6B669"
+    },
+    {
+      "path": "scripts/test-activity-browser-operator.ps1",
+      "state": "??",
+      "sha256": "CEAFC834070722011D5B39C91EF93613DEF8DA000E181AC24BBD798FC2DA0752"
+    },
+    {
+      "path": "scripts/test-activity-browser-result.mjs",
+      "state": "??",
+      "sha256": "210B06707E35F961630DDDA11C9E66675919AA0A53B2697DB9F7B50FA74AA2D0"
+    },
+    {
+      "path": "docs/CP1-B2B-07E1_manifest.json",
+      "state": "??",
+      "sha256": "625757EEACA9F8A35F95E1A2C566EFF535F39DD73D6BB1180531CE1CB1152627"
+    },
+    {
+      "path": "apps/web/src/mobile-navigation.test.tsx",
+      "state": "??",
+      "sha256": "16C1C524EB3F3B7ED810D12A6B8D6CAA4A9572E08817045BE775E3D39FC1EA74"
+    },
+    {
+      "path": "docs/CP1-B2B-07E1A_manifest.json",
+      "state": "??",
+      "sha256": "89643B1C1B4BF64C95786731DDDB710C261B8773BDB4456DBDF2315C908F2BFF"
+    },
+    {
+      "path": "e2e/activity-browser-health.ts",
+      "state": "??",
+      "sha256": "69ACC6D1B14C5B16552C9EC72B5376AD771A5378E353AC540EA216A338943131"
+    },
+    {
+      "path": "scripts/browser-evidence.mjs",
+      "state": "??",
+      "sha256": "8A2FD763F03CD21DD019175FD1B1B14E8ADAF0A6D5E6FBD2A58FC1F6D88C72C5"
+    },
+    {
+      "path": "scripts/browser-progress-reporter.mjs",
+      "state": "??",
+      "sha256": "3AFE0D14346483C5AAE2C273266D4BC44B7A32C5D5ECC6DCBC0C0381C90DF150"
+    },
+    {
+      "path": "scripts/test-browser-evidence.mjs",
+      "state": "??",
+      "sha256": "DBE45713BA7241758AA09E6E6FBEBF547BA73723F0298F4AEFA5E666BD7D95D3"
+    },
+    {
+      "path": "scripts/test-browser-health.mjs",
+      "state": "??",
+      "sha256": "0BA82E0D14DBE97518C8BD04908AC27E1631A80B0E0F546AB0119E8095B5E89F"
+    },
+    {
+      "path": "scripts/test-browser-private-acl.ps1",
+      "state": "??",
+      "sha256": "B833537354AEB2B19D9E7D9A40598B51EB10FEA1B83A78A5AC8A027940E79EC3"
+    },
+    {
+      "path": "scripts/test-browser-reporter.mjs",
+      "state": "??",
+      "sha256": "44759B175A961DEFB309E56A1CC42D13DBD31D47F8E4A0B711DBA3F4B1DF4E60"
+    },
+    {
+      "path": "scripts/test-browser-runner-lifecycle.ps1",
+      "state": "??",
+      "sha256": "EF57D8D6AFF3CE87A7C9F1931FB47C57260AB16E914E867D2B8C029B83017BD0"
+    },
+    {
+      "path": "docs/CP1-B2B-07E2E_manifest.json",
+      "state": "??",
+      "sha256": null
+    }
+  ],
+  "assets": [
+    {
+      "path": "apps/api/package.json",
+      "sha256": "317C18861B860BBA42E92FF8AA34EE18F10DADACC346AF89CA8B1922766A34B7"
+    },
+    {
+      "path": "apps/api/prisma/migrations/202610240001_init/migration.sql",
+      "sha256": "EC6B5B66A065981164A7E518D1EB25D3FCB8BC922FBACD1156BDCF4E0FB955B3"
+    },
+    {
+      "path": "apps/api/prisma/migrations/202610250002_server_sessions/migration.sql",
+      "sha256": "F09F5CB876A8BB7D6B4A8C35005A5EFCECBA877BEFFE6AC17F58988DDF58700D"
+    },
+    {
+      "path": "apps/api/prisma/migrations/202610250003_stable_csrf_token/migration.sql",
+      "sha256": "2051FE0F2ABCAFB3C3CB893115B8F91C7C628E44A019F0F30640F760D64CFA11"
+    },
+    {
+      "path": "apps/api/prisma/migrations/202610260004_master_data_import_preview/migration.sql",
+      "sha256": "6EC58539AAE7B331B6C7D395DF2E041B371CE5EBF4D14944E576A960BEDB27A2"
+    },
+    {
+      "path": "apps/api/prisma/migrations/202610270005_store_pos_hardening/migration.sql",
+      "sha256": "28523C132DB1387E47F355BC27CE6F679DAADA98DF9F246303175F4E36CDE14A"
+    },
+    {
+      "path": "apps/api/prisma/migrations/202610280006_store_sku_integrity/migration.sql",
+      "sha256": "E836CE3DD709D047622E417635DA729D6FC194178683F08B929935470F232588"
+    },
+    {
+      "path": "apps/api/prisma/migrations/202610290007_store_inventory_idempotency/migration.sql",
+      "sha256": "156E178446EA3868F9A58B31B76DB127ED8935AAA75D74884068FAF622D35D38"
+    },
+    {
+      "path": "apps/api/prisma/migrations/202611020008_shuttle_end_to_end/migration.sql",
+      "sha256": "58281D57EFFA648614BF22D6DD3FBD794CF430DBC96C08C39A2FA03C7E7729D4"
+    },
+    {
+      "path": "apps/api/prisma/migrations/202611040009_shuttle_active_subscription_uniqueness/migration.sql",
+      "sha256": "F0F9E7879D2FE92E931BD86FA33AA752CE3CFBE30B822EF0C99B5E0C1F285E88"
+    },
+    {
+      "path": "apps/api/prisma/migrations/202611080010_shuttle_financial_lifecycle/migration.sql",
+      "sha256": "C23F9AF8876580485A560B242EEE0D36D3F11264703ED1C1D8503B8650B9AD05"
+    },
+    {
+      "path": "apps/api/prisma/migrations/202611090011_shuttle_financial_tenant_integrity/migration.sql",
+      "sha256": "78578D288C141414552CF230A8D0470F56036862FAE121F68DD30411C345BECA"
+    },
+    {
+      "path": "apps/api/prisma/migrations/202611170012_operational_activities/migration.sql",
+      "sha256": "A88A97C044062D34E92CA83A340ED6A4F2A75BE77985FC2BC5212E54DAE57BF4"
+    },
+    {
+      "path": "apps/api/src/auth.ts",
+      "sha256": "DEA450DE10504DD952F1C5E714FC56FD452EEF8FFD889754585586C6647E7270"
+    },
+    {
+      "path": "apps/api/src/db.ts",
+      "sha256": "9AE8E82EE6004EEE091031A51ED4281A53BAC1E98BB208CB3823070B5929A76D"
+    },
+    {
+      "path": "apps/api/src/env.ts",
+      "sha256": "60A64C9087BA51D9EBFA695342691624B905DDE3632A8A98D1C56ADA140C9934"
+    },
+    {
+      "path": "apps/api/src/lib.ts",
+      "sha256": "60AE4D203D21673C6A18A37DFAE5D8C752C296E9C076053D550B7460366B6843"
+    },
+    {
+      "path": "apps/api/src/roles.ts",
+      "sha256": "822063171008BCE214396E284354EF3590671267AC616C4F198FF32003DCDBA3"
+    },
+    {
+      "path": "apps/api/src/types.ts",
+      "sha256": "8034D54986CBBEF22B5C09A296F666E844AD27950AEAE73E7B465AFD58D7D3B4"
+    },
+    {
+      "path": "apps/web/package.json",
+      "sha256": "974EC01791CD0787831DD868AEA2D46DE0773819E058337F1706178854E76DEF"
+    },
+    {
+      "path": "apps/web/src/api.ts",
+      "sha256": "C7202B44D3ACD16B6BCE6A7F8CEE057F020D5CB7EB6DC1B017923A654F89A576"
+    },
+    {
+      "path": "apps/web/src/session-cache.ts",
+      "sha256": "225C09BA6B6BC7C38D1318E14291A93A9165090309CF0224F557DB00555C17AC"
+    },
+    {
+      "path": "apps/web/vite.config.ts",
+      "sha256": "40851A1DCEAD72D79340F3BFA8ADC44EC3FFD9DF89E420A81C3034AF2EED859B"
+    },
+    {
+      "path": "package.json",
+      "sha256": "8821E326946F041B945F741945665D48D8FAFC2013351118C0585387C6B94263"
+    },
+    {
+      "path": "playwright.config.ts",
+      "sha256": "18CCD94F64CB37FAECBED1ECC10046DE1450488844732EC4C2D1D2AB1CCB0632"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "59726E5FE464F052815E0597E04CB0C88242D4C1C11F39DA67488FC2F5559B59"
+    },
+    {
+      "path": "services/ml/models/activity_category_v02_final/activity_category_v02_evaluation.json",
+      "sha256": "CC3320AD3444D9899399C6E1FC9F3EAED16E93E52002669D5147AB30BFDBA200"
+    },
+    {
+      "path": "services/ml/models/activity_category_v02_final/activity_category_v02.joblib",
+      "sha256": "70652CB7C5A09879296043FC1E9CEF236253E088B9BA67D5038F284D2E767A16"
+    },
+    {
+      "path": "work/e2e-job-4bd25a1df99f44ba98ea4f5dbdaaa9ee.log",
+      "sha256": "1DB3006644E33CBAB9F2196BA6281BDBA8489B849A6A3B348A3FD4E1B345164E"
+    },
+    {
+      "path": "work/e2e-job-1d44827ebb2746d4a7f20f0941832270.log",
+      "sha256": "088D57D19AFB16BB515A50D0511B0ABB9234848090BA04F76063AD51BE5A603B"
+    }
+  ],
+  "runtimeEvidence": [
+    {
+      "runId": "4bd25a1df99f44ba98ea4f5dbdaaa9ee",
+      "mode": "Migration",
+      "sessionId": 1,
+      "provenance": "Original 07C run record, event journal, job marker, worker stdout/stderr; matches the unchanged 07C fingerprint artifact.",
+      "files": [
+        {
+          "path": "work/activity-qa-4bd25a1df99f44ba98ea4f5dbdaaa9ee/events.jsonl",
+          "sha256": "576825BB5CEF3501186CEFFD473E4953A923DCBFC082B83BDB44638C04AFC7C4",
+          "bytes": 912
+        },
+        {
+          "path": "work/activity-qa-4bd25a1df99f44ba98ea4f5dbdaaa9ee/migration.err",
+          "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "bytes": 0
+        },
+        {
+          "path": "work/activity-qa-4bd25a1df99f44ba98ea4f5dbdaaa9ee/migration.log",
+          "sha256": "51CDC2CCE967BBC7BCFB97D162C0FF853D8D1BC10C2E944CF066CAC0724A0F37",
+          "bytes": 419
+        },
+        {
+          "path": "work/activity-qa-4bd25a1df99f44ba98ea4f5dbdaaa9ee/run.json",
+          "sha256": "32248CD7C88850ADBF807E1127A2F2A4DABFC991070834C5EA7737D487498B1A",
+          "bytes": 324
+        }
+      ]
+    },
+    {
+      "runId": "c98cb4a5e43746bab7e175feaffa6e83",
+      "mode": "PostgreSQLIntegration",
+      "sessionId": 1,
+      "provenance": "Reviewed historical failed run: Vitest 2 passed / 3 failed. Immutable source journal, job marker and evidence-manifest hashes verified; not a successful acceptance.",
+      "files": [
+        {
+          "path": "work/activity-qa-c98cb4a5e43746bab7e175feaffa6e83/events.jsonl",
+          "sha256": "C3D224AF0D228E58D6D41099F72D8504360B9888388E400C27209434E46BFAA8",
+          "bytes": 1193
+        },
+        {
+          "path": "work/activity-qa-c98cb4a5e43746bab7e175feaffa6e83/fixture-recovery.err",
+          "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "bytes": 0
+        },
+        {
+          "path": "work/activity-qa-c98cb4a5e43746bab7e175feaffa6e83/fixture-recovery.log",
+          "sha256": "2A11C44F8EAEE7A499FF92BCEABA7B77AB52E08C5B031FC08E4B9D3CDFE89428",
+          "bytes": 63
+        },
+        {
+          "path": "work/activity-qa-c98cb4a5e43746bab7e175feaffa6e83/fixture-setup.err",
+          "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "bytes": 0
+        },
+        {
+          "path": "work/activity-qa-c98cb4a5e43746bab7e175feaffa6e83/fixture-setup.log",
+          "sha256": "488578B6E3BFE9857CF1AF1711E3035AD9B7F28F500BFDBF14BAE9C818A7BBF9",
+          "bytes": 60
+        },
+        {
+          "path": "work/activity-qa-c98cb4a5e43746bab7e175feaffa6e83/integration.err",
+          "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "bytes": 0
+        },
+        {
+          "path": "work/activity-qa-c98cb4a5e43746bab7e175feaffa6e83/integration.log",
+          "sha256": "376AE027EF49D538811F01C1AD350C2F981D4C21CA045A34D42125A055C1F801",
+          "bytes": 146
+        },
+        {
+          "path": "work/activity-qa-c98cb4a5e43746bab7e175feaffa6e83/integration.vitest.json",
+          "sha256": "F4835ED987D78F8FFEDE4B9B8240C8B7E4AA80E065982C45DEDD880099280B2D",
+          "bytes": 8222
+        },
+        {
+          "path": "work/activity-qa-c98cb4a5e43746bab7e175feaffa6e83/run.json",
+          "sha256": "7C21C56F232145BBACDC64D5EB27DE5D16C83CF7ACBB847A49E12E2181C9E351",
+          "bytes": 336
+        },
+        {
+          "path": "work/activity-qa-c98cb4a5e43746bab7e175feaffa6e83/evidence-manifest.json",
+          "sha256": "B765FB570BD4B1B41445643003AA73CC08F53579FF74A377E0CFD96BE56D10EE",
+          "bytes": 2665
+        }
+      ]
+    },
+    {
+      "runId": "83a98e27ac0f4d9c9e99be88ca61c695",
+      "mode": "PostgreSQLIntegration",
+      "sessionId": 1,
+      "provenance": "Historical FAIL: 4 passed / 1 failed, dashboard at5008ms; 8 events match runID and original evidence-manifest, journal false retained.",
+      "files": [
+        {
+          "path": "work/activity-qa-83a98e27ac0f4d9c9e99be88ca61c695/events.jsonl",
+          "sha256": "5F70C9D914E10183F2769DEF9B0F31D5929E5042B6C34F163A9106A83AD3D9FE",
+          "bytes": 1193
+        },
+        {
+          "path": "work/activity-qa-83a98e27ac0f4d9c9e99be88ca61c695/fixture-recovery.err",
+          "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "bytes": 0
+        },
+        {
+          "path": "work/activity-qa-83a98e27ac0f4d9c9e99be88ca61c695/fixture-recovery.log",
+          "sha256": "8B9A9F143EF3837890525CB77009838376D8A75730936E7D14C4A98BB96E0AA4",
+          "bytes": 63
+        },
+        {
+          "path": "work/activity-qa-83a98e27ac0f4d9c9e99be88ca61c695/fixture-setup.err",
+          "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "bytes": 0
+        },
+        {
+          "path": "work/activity-qa-83a98e27ac0f4d9c9e99be88ca61c695/fixture-setup.log",
+          "sha256": "C1BD32E22B2B1E0BCD447C1D08C0B0FD624EAF8E6B87FBBCD8F27ADC3D37B8E6",
+          "bytes": 60
+        },
+        {
+          "path": "work/activity-qa-83a98e27ac0f4d9c9e99be88ca61c695/integration.err",
+          "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "bytes": 0
+        },
+        {
+          "path": "work/activity-qa-83a98e27ac0f4d9c9e99be88ca61c695/integration.log",
+          "sha256": "F8EBBA100B06714F1B06974DFB264354C2AF0A6CE6DB32766A7704CB6DBE9C73",
+          "bytes": 146
+        },
+        {
+          "path": "work/activity-qa-83a98e27ac0f4d9c9e99be88ca61c695/integration.vitest.json",
+          "sha256": "01AEFE85E1C005DF9FF68873B78D0FAD3FD052A948478656971CEC244910D542",
+          "bytes": 5080
+        },
+        {
+          "path": "work/activity-qa-83a98e27ac0f4d9c9e99be88ca61c695/run.json",
+          "sha256": "28BEA3D12540369738675FCE49B4CBCD1AFEE4DD3EADFED8BBA64FADCE844011",
+          "bytes": 336
+        },
+        {
+          "path": "work/activity-qa-83a98e27ac0f4d9c9e99be88ca61c695/evidence-manifest.json",
+          "sha256": "1E05DDEEA19E959C665CD7269604FC7156C85A9F656967D8F5AD119ABB8E2E11",
+          "bytes": 2665
+        }
+      ]
+    },
+    {
+      "runId": "6159e3a306624c5198d9bef42d96081e",
+      "mode": "PostgreSQLIntegration",
+      "sessionId": 1,
+      "provenance": "Verified immutable PostgreSQL5/5PASS; rawJSONstrictvalidator and original10file hashes plus finaljournal true/errors0 checked during07E. No browser acceptance claimed.",
+      "files": [
+        {
+          "path": "work/activity-qa-6159e3a306624c5198d9bef42d96081e/events.jsonl",
+          "sha256": "A6782893BB4C591E050C9650F764EB499C0AFE9577FA06A2210967A37DD9A83F",
+          "bytes": 1316
+        },
+        {
+          "path": "work/activity-qa-6159e3a306624c5198d9bef42d96081e/fixture-recovery.err",
+          "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "bytes": 0
+        },
+        {
+          "path": "work/activity-qa-6159e3a306624c5198d9bef42d96081e/fixture-recovery.log",
+          "sha256": "E1BCB2C6AAEFBF17954CE4E87BB33826D088645AB25C7395D46B2D5B7185AEDD",
+          "bytes": 63
+        },
+        {
+          "path": "work/activity-qa-6159e3a306624c5198d9bef42d96081e/fixture-setup.err",
+          "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "bytes": 0
+        },
+        {
+          "path": "work/activity-qa-6159e3a306624c5198d9bef42d96081e/fixture-setup.log",
+          "sha256": "EA1996B7C3E87D0A132861945679B73BA973F6ADC55E677313CC8F4B02F525FD",
+          "bytes": 60
+        },
+        {
+          "path": "work/activity-qa-6159e3a306624c5198d9bef42d96081e/integration-result.json",
+          "sha256": "80E8B6B1249F3300B62AB544BBAB4FF4A9F872F423B7498DB0B88A5E101E1D30",
+          "bytes": 1316
+        },
+        {
+          "path": "work/activity-qa-6159e3a306624c5198d9bef42d96081e/integration.err",
+          "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+          "bytes": 0
+        },
+        {
+          "path": "work/activity-qa-6159e3a306624c5198d9bef42d96081e/integration.log",
+          "sha256": "597B79D0B5460E7E8C734D9A5A1E6FBF5E70112F468A5D21C29A605FD1B43208",
+          "bytes": 146
+        },
+        {
+          "path": "work/activity-qa-6159e3a306624c5198d9bef42d96081e/integration.vitest.json",
+          "sha256": "97F33CB88C61296BD99A7E97E1C9945E122434EFA533B0656EE97249710099FB",
+          "bytes": 2474
+        },
+        {
+          "path": "work/activity-qa-6159e3a306624c5198d9bef42d96081e/run.json",
+          "sha256": "7A34357CA9DF49558A888FA91524851AE17C4293ED0601C23634896BD3A978F0",
+          "bytes": 336
+        },
+        {
+          "path": "work/activity-qa-6159e3a306624c5198d9bef42d96081e/evidence-manifest.json",
+          "sha256": "612720B810DA4B9667E973A35822CC3535ABFC23454C8E069E9CE8A020CB5478",
+          "bytes": 2930
+        }
+      ]
+    },
+    {
+      "runId": "1d44827ebb2746d4a7f20f0941832270",
+      "mode": "ActivityBrowser",
+      "archiveContract": "exact-immutable-archive",
+      "files": [
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/api.err",
+          "bytes": 78,
+          "sha256": "6EE4C4BA85BFBABCE15FEC3A75A9C11F0D5B136423F273704E3EC0B23C5810B2"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/api.log",
+          "bytes": 78,
+          "sha256": "6EE4C4BA85BFBABCE15FEC3A75A9C11F0D5B136423F273704E3EC0B23C5810B2"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-artifacts/activity-browser.07e1-Acti-0cbf7--audit-and-cursor-isolation-desktop-utc/error-context.md",
+          "bytes": 20992,
+          "sha256": "9A3D4D3B849586682613BE5F12A5EF764141F6009BF810F5E042E5618073151E"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-artifacts/activity-browser.07e1-Acti-1acad-ries-and-timezone-stability-desktop-utc/error-context.md",
+          "bytes": 26211,
+          "sha256": "13BED38CA55BF04A6E1C774C049901E4CD7E2A0E928A21B1B894DCEB57308475"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-artifacts/activity-browser.07e1-Acti-1b3d7-persisted-activity-creation-desktop-utc/error-context.md",
+          "bytes": 21859,
+          "sha256": "407979C13C2CE6D394723D4CF5730B2932ABBCC3DCE6704B6E09961D854E7DB9"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-artifacts/activity-browser.07e1-Acti-1b3d7-persisted-activity-creation-mobile-wib/error-context.md",
+          "bytes": 35753,
+          "sha256": "C812DCB35BC40CCAA73D72FA53FC41FCA8F3691D0574DC9AB8AD4966B1D69092"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-artifacts/activity-browser.07e1-Acti-1e267-rrection-revision-and-audit-desktop-utc/error-context.md",
+          "bytes": 21858,
+          "sha256": "918EFB3622B7EC211A84129C21914B47C2FFD046C70885188B95C82E768A40D0"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-artifacts/activity-browser.07e1-Acti-34193-ntrols-and-denied-mutations-desktop-utc/error-context.md",
+          "bytes": 23325,
+          "sha256": "07949952872D1FD5993FDEC87ADB9957EB148610D47D30A05085641511518D21"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-artifacts/activity-browser.07e1-Acti-35240--and-tenant-cache-isolation-desktop-utc/error-context.md",
+          "bytes": 23618,
+          "sha256": "17B34147BB8C38CAE20E2AC03F74839CA6076FC6ED394CB0C0F7DF0B90EFF57F"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-artifacts/activity-browser.07e1-Acti-42f92--console-and-network-health-desktop-utc/error-context.md",
+          "bytes": 29316,
+          "sha256": "32F77FAC862D3A847EC546347704DF8EA7851CDD4A4F8EC837E0DBFF0DA579A7"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-artifacts/activity-browser.07e1-Acti-74b09-nciliation-after-correction-desktop-utc/error-context.md",
+          "bytes": 23680,
+          "sha256": "3B6F1FB71DEDE2C35EF0A312ECADFA319283D8DE9A47724D033ABC1E6AF070C2"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-artifacts/activity-browser.07e1-Acti-992b6-cookie-and-CSRF-enforcement-desktop-utc/error-context.md",
+          "bytes": 34667,
+          "sha256": "DD18A9EB8DEEE0CED386C618529873D4F82C8DC5F76BE4DEB9BD31653B8F822C"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-artifacts/activity-browser.07e1-Acti-a3517-n-labels-and-keyboard-focus-desktop-utc/error-context.md",
+          "bytes": 29114,
+          "sha256": "42704770555BA3A4BB040C9F4200A0EB712185149B0849137857453D51363B3C"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-artifacts/activity-browser.07e1-Acti-c3d79--logout-and-revoked-session-desktop-utc/error-context.md",
+          "bytes": 18575,
+          "sha256": "F2D36D222B94E75A74663A138A11C9261AB4CDFCEB42A8C00FB03BB10814ECFF"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-artifacts/activity-browser.07e1-Acti-c3d79--logout-and-revoked-session-mobile-wib/error-context.md",
+          "bytes": 18485,
+          "sha256": "C0389473E9167E2F7729435436E952144D481862ACA716EB9737C188F4C0D785"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-artifacts/activity-browser.07e1-Acti-dccda-ction-and-stale-UI-conflict-desktop-utc/error-context.md",
+          "bytes": 20193,
+          "sha256": "3923123B79181188DF854567BC5ED630101AA96790093F92ED14AFB7BCA1480B"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-discovery-result.json",
+          "bytes": 94,
+          "sha256": "08FE0B47C528CD84190D49258FC5A6C798ECA7F6C86E58D57BDCFFA26BAB687E"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-discovery-validation.err",
+          "bytes": 0,
+          "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-discovery-validation.log",
+          "bytes": 78,
+          "sha256": "6EE4C4BA85BFBABCE15FEC3A75A9C11F0D5B136423F273704E3EC0B23C5810B2"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-discovery.err",
+          "bytes": 0,
+          "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-discovery.json",
+          "bytes": 21522,
+          "sha256": "F6D81828CB6F0C2CA8284E351005721773EE65032C16F959699D9CC4A37B1125"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser-discovery.log",
+          "bytes": 78,
+          "sha256": "6EE4C4BA85BFBABCE15FEC3A75A9C11F0D5B136423F273704E3EC0B23C5810B2"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser.err",
+          "bytes": 0,
+          "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/browser.log",
+          "bytes": 78,
+          "sha256": "6EE4C4BA85BFBABCE15FEC3A75A9C11F0D5B136423F273704E3EC0B23C5810B2"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/events.jsonl",
+          "bytes": 1847,
+          "sha256": "7A8206B5D7A7B80279F0EC08D6D79E6249674B4F7A0C9AD70B8F8B55BBA99567"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/fixture-recovery.err",
+          "bytes": 0,
+          "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/fixture-recovery.log",
+          "bytes": 78,
+          "sha256": "6EE4C4BA85BFBABCE15FEC3A75A9C11F0D5B136423F273704E3EC0B23C5810B2"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/fixture-setup.err",
+          "bytes": 0,
+          "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/fixture-setup.log",
+          "bytes": 78,
+          "sha256": "6EE4C4BA85BFBABCE15FEC3A75A9C11F0D5B136423F273704E3EC0B23C5810B2"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/run.json",
+          "bytes": 330,
+          "sha256": "708726FFC993E886D7D30983207511D61ED8AFF9A7ED9F5F0F35147FA531BB08"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/web.err",
+          "bytes": 0,
+          "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+        },
+        {
+          "path": "work/activity-qa-1d44827ebb2746d4a7f20f0941832270/web.log",
+          "bytes": 78,
+          "sha256": "6EE4C4BA85BFBABCE15FEC3A75A9C11F0D5B136423F273704E3EC0B23C5810B2"
+        }
+      ]
+    }
+  ]
+}

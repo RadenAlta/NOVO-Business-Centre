@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "identity": {
+    "database": "novo_test",
+    "role": "novo_qa",
+    "schema": "public",
+    "version": "170012",
+    "system_id": "7708760802101465122"
+  },
+  "schemaSha256": "d83e184d81361dae6380a69e7aaa92d4201e3721fd5f5688c8bf6807c51e04a2",
+  "migrations": [
+    {
+      "name": "202610240001_init",
+      "sha256": "ec6b5b66a065981164a7e518d1eb25d3fcb8bc922fbacd1156bdcf4e0fb955b3"
+    },
+    {
+      "name": "202610250002_server_sessions",
+      "sha256": "f09f5cb876a8bb7d6b4a8c35005a5efcecba877beffe6ac17f58988ddf58700d"
+    },
+    {
+      "name": "202610250003_stable_csrf_token",
+      "sha256": "2051fe0f2abcafb3c3cb893115b8f91c7c628e44a019f0f30640f760d64cfa11"
+    },
+    {
+      "name": "202610260004_master_data_import_preview",
+      "sha256": "6ec58539aae7b331b6c7d395df2e041b371ce5ebf4d14944e576a960bedb27a2"
+    },
+    {
+      "name": "202610270005_store_pos_hardening",
+      "sha256": "28523c132db1387e47f355bc27ce6f679daada98df9f246303175f4e36cde14a"
+    },
+    {
+      "name": "202610280006_store_sku_integrity",
+      "sha256": "e836ce3dd709d047622e417635da729d6fc194178683f08b929935470f232588"
+    },
+    {
+      "name": "202610290007_store_inventory_idempotency",
+      "sha256": "156e178446ea3868f9a58b31b76db127ed8935aaa75d74884068faf622d35d38"
+    },
+    {
+      "name": "202611020008_shuttle_end_to_end",
+      "sha256": "58281d57effa648614bf22d6dd3fbd794cf430dbc96c08c39a2fa03c7e7729d4"
+    },
+    {
+      "name": "202611040009_shuttle_active_subscription_uniqueness",
+      "sha256": "f0f9e7879d2fe92e931bd86fa33aa752ce3cfbe30b822ef0c99b5e0c1f285e88"
+    },
+    {
+      "name": "202611080010_shuttle_financial_lifecycle",
+      "sha256": "c23f9af8876580485a560b242eee0d36d3f11264703ed1c1d8503b8650b9ad05"
+    },
+    {
+      "name": "202611090011_shuttle_financial_tenant_integrity",
+      "sha256": "78578d288c141414552cf230a8d0470f56036862fae121f68dd30411c345beca"
+    },
+    {
+      "name": "202611170012_operational_activities",
+      "sha256": "a88a97c044062d34e92ca83a340ed6a4f2a75be77985fc2bc5212e54dae57bf4"
+    },
+    {
+      "name": "202611200013_catering_vendor_fees",
+      "sha256": "78d720cb8bd31eca28aeccd3d6a3fa4811028067786ec36f55980b1de2ca10b1"
+    },
+    {
+      "name": "202611200014_funding_categories_ledger",
+      "sha256": "b2d476cf26441a2ad7c8f236c6ee5180d7fb2b287689798856686e8d35970da9"
+    },
+    {
+      "name": "202611200015_financing_procurement",
+      "sha256": "7882694c53743a2ea864d55e6a3dcec0de49c34bc3d552c184b70bd9eebd888e"
+    },
+    {
+      "name": "202611200016_backup_catalogue",
+      "sha256": "197c0ec8346b75622ff749093efd156791e6ae9504739e5fffb692c742278f7e"
+    }
+  ],
+  "lockSha256": "e0f301404b533bea819cafbc56ca2a9d9bcc2cf97d6350473e3a008f0637cc12",
+  "scope": "013-015-only",
+  "applyNames": [
+    "202611200013_catering_vendor_fees",
+    "202611200014_funding_categories_ledger",
+    "202611200015_financing_procurement"
+  ],
+  "excludedName": "202611200016_backup_catalogue"
+}

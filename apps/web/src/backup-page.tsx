@@ -1,0 +1,30 @@
+import {useState} from "react";
+import {useMutation,useQuery,useQueryClient} from "@tanstack/react-query";
+import {api,ApiError,type Session} from "./api";
+import {protectedQueryKey} from "./session-cache";
+
+type Capabilities={operatorBound:boolean;backupEnabled:boolean;restoreEnabled:boolean;status:string;reason:string;retention:string};
+export type BackupRow={id:string;reference:string;status:string;integrity:string;errorCode:string|null;createdAt:string;receipt:{bytes:string;attachmentCount:number;schemaSha256:string;manifestSha256:string;postgresMajor:number}|null};
+const errorText=(error:unknown)=>error instanceof ApiError?error.message:"Layanan backup belum dapat dihubungi. Tidak ada keberhasilan yang dapat dikonfirmasi.";
+export function BackupTable({items}:{items:BackupRow[]}){return <div style={{overflowX:"auto"}}><table><caption>50 pekerjaan backup terbaru — database dan lampiran</caption><thead><tr><th scope="col">Referensi / waktu</th><th scope="col">Status</th><th scope="col">Integritas</th><th scope="col">Ukuran / lampiran</th><th scope="col">Schema / checksum manifest terenkripsi</th></tr></thead><tbody>{items.map(row=><tr key={row.id}><th scope="row">{row.reference}<br/><time dateTime={row.createdAt}>{row.createdAt}</time></th><td>{row.status}{row.errorCode&&<p role="alert">{row.errorCode}</p>}</td><td>{row.integrity}</td><td>{row.receipt?`${row.receipt.bytes} byte / ${row.receipt.attachmentCount} lampiran`:"Belum tersedia"}</td><td>{row.receipt?<><p>PostgreSQL {row.receipt.postgresMajor}</p><code style={{overflowWrap:"anywhere"}}>{row.receipt.schemaSha256}</code><br/><code style={{overflowWrap:"anywhere"}}>{row.receipt.manifestSha256}</code></>:"Belum tersedia"}</td></tr>)}</tbody></table>{!items.length&&<p>Tidak ada pekerjaan tercatat. Ini bukan bukti bahwa backup telah dibuat.</p>}</div>;}
+export function BackupPage({session}:{session:Session}){
+ const allowed=session.user.role==="SUPER_ADMIN",client=useQueryClient(),[reference,setReference]=useState(""),[includeAttachments,setIncludeAttachments]=useState(false),[selected,setSelected]=useState("");
+ const capability=useQuery({queryKey:protectedQueryKey("backup-capabilities",session),queryFn:({signal})=>api<Capabilities>("/admin/backups/capabilities",{signal}),enabled:allowed,retry:false});
+ const jobs=useQuery({queryKey:protectedQueryKey("backups",session),queryFn:({signal})=>api<{items:BackupRow[]}>("/admin/backups",{signal}),enabled:allowed&&capability.data?.operatorBound===true,retry:false,refetchInterval:query=>query.state.data?.items.some(j=>["REQUESTED","RUNNING","VERIFYING"].includes(j.status))?3000:false});
+ const history=useQuery({queryKey:protectedQueryKey("backup-history",session,selected),queryFn:({signal})=>api<{items:{id:string;action:string;createdAt:string}[]}>(`/admin/backups/${selected}/history`,{signal}),enabled:!!selected&&capability.data?.operatorBound===true,retry:false});
+ const mutation=useMutation({mutationFn:({path,body}:{path:string;body:unknown})=>api(path,{method:"POST",body:JSON.stringify(body)}),onSettled:async()=>{await client.invalidateQueries({queryKey:protectedQueryKey("backups",session)});await client.invalidateQueries({queryKey:protectedQueryKey("backup-history",session,selected)});}});
+ if(!allowed)return <section><h1>Backup dan Restore</h1><p role="alert">Hanya administrator infrastruktur yang ditunjuk dapat mengakses backup sistem.</p></section>;
+ return <section><h1>Backup dan Restore</h1><p>Arsip database dan lampiran bersifat privat. Restore nyata memerlukan otorisasi terpisah dan tidak tersedia melalui halaman ini.</p>
+ {capability.isPending&&<p role="status">Memeriksa kesiapan provider…</p>}{capability.error&&<p role="alert">{errorText(capability.error)}</p>}
+ {capability.data&&<><p role="status">{capability.data.status}: {capability.data.reason}</p><p>Retensi: {capability.data.retention}</p></>}
+ <form onSubmit={event=>{event.preventDefault();if(capability.data?.backupEnabled&&includeAttachments)mutation.mutate({path:"/admin/backups",body:{reference,includeAttachments:true}});}}>
+ <label>Referensi permintaan<input required minLength={3} maxLength={80} pattern="[a-zA-Z0-9_-]+" value={reference} onChange={e=>setReference(e.target.value)} disabled={!capability.data?.backupEnabled||mutation.isPending}/></label>
+ <label><input type="checkbox" required checked={includeAttachments} onChange={e=>setIncludeAttachments(e.target.checked)} disabled={!capability.data?.backupEnabled||mutation.isPending}/>Sertakan seluruh lampiran dari snapshot database yang sama.</label>
+ <button type="submit" disabled={!capability.data?.backupEnabled||!includeAttachments||mutation.isPending}>Minta backup lengkap</button></form>
+ {mutation.isPending&&<p role="status">Permintaan diproses; belum dinyatakan berhasil.</p>}{mutation.error&&<p role="alert">{errorText(mutation.error)}</p>}{mutation.isSuccess&&<p role="status">Server menerima dan menyelesaikan permintaan. Periksa status serta integritas pekerjaan.</p>}
+ {jobs.error&&<p role="alert">{errorText(jobs.error)}</p>}{jobs.data&&<><BackupTable items={jobs.data.items}/><label>Pilih pekerjaan untuk histori<select value={selected} onChange={e=>{setSelected(e.target.value);mutation.reset();}}><option value="">Pilih backup</option>{jobs.data.items.map(j=><option key={j.id} value={j.id}>{j.reference}</option>)}</select></label>
+ <button disabled={!selected||mutation.isPending||!capability.data?.backupEnabled} onClick={()=>mutation.mutate({path:`/admin/backups/${selected}/verify`,body:{}})}>Periksa integritas</button>
+ <button disabled={!selected||mutation.isPending} onClick={()=>mutation.mutate({path:`/admin/backups/${selected}/restore-preflight`,body:{confirmReview:true}})}>Periksa prasyarat restore (tanpa restore)</button></>}
+ {history.error&&<p role="alert">{errorText(history.error)}</p>}{history.data&&<ul aria-label="Histori backup">{history.data.items.map(e=><li key={e.id}>{e.createdAt}: {e.action}</li>)}</ul>}
+ </section>;
+}

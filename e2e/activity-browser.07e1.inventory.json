@@ -1,0 +1,19 @@
+{
+  "suite": "Activity browser-only 07E1",
+  "file": "activity-browser.07e1.spec.ts",
+  "projects": ["desktop-utc", "mobile-wib"],
+  "tests": [
+    "01 authentication persistence logout and revoked session",
+    "02 required fields and persisted activity creation",
+    "03 category correction revision and audit",
+    "04 simultaneous correction and stale UI conflict",
+    "05 tenant detail correction audit and cursor isolation",
+    "06 role controls and denied mutations",
+    "07 dashboard reconciliation after correction",
+    "08 half-open WIB boundaries and timezone stability",
+    "09 pagination and tenant cache isolation",
+    "10 responsive navigation labels and keyboard focus",
+    "11 browser navigation console and network health",
+    "12 session cookie and CSRF enforcement"
+  ]
+}

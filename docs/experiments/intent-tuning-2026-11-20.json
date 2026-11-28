@@ -1,0 +1,202 @@
+{
+  "protocol": "legacy-intent-training-partition-stratified-3fold-v1",
+  "source": "Synthetic INTENT_CORPUS in services/ml/app/training.py; not cooperative records",
+  "source_sha256": "aacd352b0304af8ed542fef0321c0d2fab53e60e080510715c68be0e99634cdc",
+  "seed": 42,
+  "training_rows": 24,
+  "excluded_legacy_test_rows": 8,
+  "environment": {
+    "python": "3.12.10",
+    "scikit_learn": "1.9.1",
+    "numpy": "2.5.5"
+  },
+  "excluded_test_ids": [
+    11,
+    3,
+    1,
+    17,
+    31,
+    22,
+    14,
+    26
+  ],
+  "folds": [
+    {
+      "train_ids": [
+        21,
+        24,
+        9,
+        15,
+        7,
+        19,
+        0,
+        10,
+        8,
+        4,
+        2,
+        27,
+        25,
+        20,
+        28,
+        18
+      ],
+      "validation_ids": [
+        5,
+        23,
+        6,
+        12,
+        29,
+        13,
+        30,
+        16
+      ]
+    },
+    {
+      "train_ids": [
+        5,
+        23,
+        24,
+        6,
+        12,
+        29,
+        9,
+        13,
+        30,
+        16,
+        7,
+        10,
+        4,
+        25,
+        20,
+        18
+      ],
+      "validation_ids": [
+        21,
+        15,
+        19,
+        0,
+        8,
+        2,
+        27,
+        28
+      ]
+    },
+    {
+      "train_ids": [
+        5,
+        21,
+        23,
+        6,
+        12,
+        29,
+        15,
+        13,
+        30,
+        16,
+        19,
+        0,
+        8,
+        2,
+        27,
+        28
+      ],
+      "validation_ids": [
+        24,
+        9,
+        7,
+        10,
+        4,
+        25,
+        20,
+        18
+      ]
+    }
+  ],
+  "metric": "macro_f1",
+  "results": [
+    {
+      "c": 0.1,
+      "ngram_max": 1,
+      "fold_macro_f1": [
+        0.363095238095238,
+        0.5,
+        0.44999999999999996
+      ],
+      "mean_macro_f1": 0.43769841269841264,
+      "std_macro_f1": 0.05656397702692543,
+      "baseline": false
+    },
+    {
+      "c": 0.1,
+      "ngram_max": 2,
+      "fold_macro_f1": [
+        0.363095238095238,
+        0.5,
+        0.44999999999999996
+      ],
+      "mean_macro_f1": 0.43769841269841264,
+      "std_macro_f1": 0.05656397702692543,
+      "baseline": false
+    },
+    {
+      "c": 1.0,
+      "ngram_max": 1,
+      "fold_macro_f1": [
+        0.363095238095238,
+        0.5,
+        0.44999999999999996
+      ],
+      "mean_macro_f1": 0.43769841269841264,
+      "std_macro_f1": 0.05656397702692543,
+      "baseline": false
+    },
+    {
+      "c": 1.0,
+      "ngram_max": 2,
+      "fold_macro_f1": [
+        0.363095238095238,
+        0.5,
+        0.44999999999999996
+      ],
+      "mean_macro_f1": 0.43769841269841264,
+      "std_macro_f1": 0.05656397702692543,
+      "baseline": true
+    },
+    {
+      "c": 10.0,
+      "ngram_max": 1,
+      "fold_macro_f1": [
+        0.363095238095238,
+        0.5,
+        0.44999999999999996
+      ],
+      "mean_macro_f1": 0.43769841269841264,
+      "std_macro_f1": 0.05656397702692543,
+      "baseline": false
+    },
+    {
+      "c": 10.0,
+      "ngram_max": 2,
+      "fold_macro_f1": [
+        0.363095238095238,
+        0.5,
+        0.44999999999999996
+      ],
+      "mean_macro_f1": 0.43769841269841264,
+      "std_macro_f1": 0.05656397702692543,
+      "baseline": false
+    }
+  ],
+  "selected_development_configuration": {
+    "c": 0.1,
+    "ngram_max": 1
+  },
+  "cv_delta_from_baseline": 0.0,
+  "serving_model_changed": false,
+  "limitations": [
+    "24 synthetic development rows only; no production accuracy claim",
+    "Selection and comparison share CV folds: selection bias, not a final test estimate",
+    "Existing legacy test partition excluded; F4 data/artifacts/holdout not used",
+    "No final refit, model serialization, provider call or deployment"
+  ]
+}

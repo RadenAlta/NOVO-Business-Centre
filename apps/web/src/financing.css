@@ -1,0 +1,14 @@
+.financing { display: grid; gap: 1.25rem; }
+.financing-field { display: grid; gap: .4rem; margin-block: .6rem; }
+.financing-form { margin-block: 1rem; border-block-start: 1px solid #cbd5e1; padding-block: .8rem; }
+.financing-form fieldset { border: 0; padding: 0; display: grid; gap: .7rem; min-width: 0; }
+.financing input:user-invalid { border: 2px solid #b42318; }
+.financing :is(input,select,textarea,button,summary):focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+.financing-summary,.financing-line { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,12rem),1fr)); gap: 1rem; }
+.financing-summary dd { margin: .4rem 0; font-weight: 700; }
+.financing-table { overflow-x: auto; }
+.financing table { width: 100%; border-collapse: collapse; }
+.financing :is(th,td) { padding: .75rem; text-align: start; border-block-end: 1px solid #cbd5e1; overflow-wrap: anywhere; }
+.financing nav { margin-block: 1rem; }
+
+.financing pre { white-space: pre-wrap; overflow-wrap: anywhere; }

@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-21",
+  "changedVersions": [
+    {
+      "oldPath": "scripts/apply-qa-migrations-013-015.ps1",
+      "oldSha256": "7CC7F226712175467DC276A39CB2E72347403D7FC2A203CC3540B8C3FA72975D",
+      "newPath": "scripts/apply-qa-migrations-013-015-streamfix.ps1",
+      "newSha256": "4EE95FCBC7512394A363172F8E2A70C240D8AD398AEFAF6B29579F0B79CF66E6"
+    },
+    {
+      "oldPath": "scripts/qa-migrations-013-015-core.ps1",
+      "oldSha256": "1E8EAC20990E36216AEDF3515D27ABFB8D7DFFBA6D240E5C3C530E38416858D7",
+      "newPath": "scripts/qa-migrations-013-015-core-streamfix.ps1",
+      "newSha256": "991AFE76FC235D317B463140701E84A12AE612502E5A0467A680FC6EB04E01CD"
+    },
+    {
+      "oldPath": "scripts/test-qa-migrations-013-015.ps1",
+      "oldSha256": "79AC6E64C8841CB2C00A223FC1C8D7C220BA53F52FD65053B896D37200A6CE88",
+      "newPath": "scripts/test-qa-migrations-013-015-streamfix.ps1",
+      "newSha256": "6C84FE31E4EC6D637304B4626AFFCCF7D69C345D9CC1E618D59C3535489678A8"
+    },
+    {
+      "oldPath": null,
+      "oldSha256": null,
+      "newPath": "scripts/test-qa-snapshot-streamfix.ps1",
+      "newSha256": "43C3BDFB75C9C538A311F34C8D07825326A2424D1E0858968CDEB42A939A8A4A"
+    }
+  ],
+  "originalsPreserved": [
+    {
+      "path": "scripts/apply-qa-migrations-013-015.ps1",
+      "sha256": "7CC7F226712175467DC276A39CB2E72347403D7FC2A203CC3540B8C3FA72975D",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/qa-migrations-013-015-core.ps1",
+      "sha256": "1E8EAC20990E36216AEDF3515D27ABFB8D7DFFBA6D240E5C3C530E38416858D7",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/test-qa-migrations-013-015.ps1",
+      "sha256": "79AC6E64C8841CB2C00A223FC1C8D7C220BA53F52FD65053B896D37200A6CE88",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/review-qa-migrations-013-015.ps1",
+      "sha256": "C6568746CBF172C73579CA3A539321D4D92340B1DC87B8594D8EE6639858528F",
+      "unchanged": true
+    },
+    {
+      "path": "apps/api/prisma/review-qa-013-015.mjs",
+      "sha256": "D529BBA9C7E58A710014D5AED4F70B4E49A52211EABF345AE5143138CB6F5C8F",
+      "unchanged": true
+    },
+    {
+      "path": "docs/qa-migrations-013-015.review.json",
+      "sha256": "95BA3FCBE5170CDC24A2ED8DB7C634B7D33252AFAE0DBEA8E7C5198A631415D7",
+      "unchanged": true
+    },
+    {
+      "path": "apps/api/prisma/migrations/202610240001_init/migration.sql",
+      "sha256": "EC6B5B66A065981164A7E518D1EB25D3FCB8BC922FBACD1156BDCF4E0FB955B3",
+      "unchanged": true
+    },
+    {
+      "path": "apps/api/prisma/migrations/202610250002_server_sessions/migration.sql",
+      "sha256": "F09F5CB876A8BB7D6B4A8C35005A5EFCECBA877BEFFE6AC17F58988DDF58700D",
+      "unchanged": true
+    },
+    {
+      "path": "apps/api/prisma/migrations/202610250003_stable_csrf_token/migration.sql",
+      "sha256": "2051FE0F2ABCAFB3C3CB893115B8F91C7C628E44A019F0F30640F760D64CFA11",
+      "unchanged": true
+    },
+    {
+      "path": "apps/api/prisma/migrations/202610260004_master_data_import_preview/migration.sql",
+      "sha256": "6EC58539AAE7B331B6C7D395DF2E041B371CE5EBF4D14944E576A960BEDB27A2",
+      "unchanged": true
+    },
+    {
+      "path": "apps/api/prisma/migrations/202610270005_store_pos_hardening/migration.sql",
+      "sha256": "28523C132DB1387E47F355BC27CE6F679DAADA98DF9F246303175F4E36CDE14A",
+      "unchanged": true
+    },
+    {
+      "path": "apps/api/prisma/migrations/202610280006_store_sku_integrity/migration.sql",
+      "sha256": "E836CE3DD709D047622E417635DA729D6FC194178683F08B929935470F232588",
+      "unchanged": true
+    },
+    {
+      "path": "apps/api/prisma/migrations/202610290007_store_inventory_idempotency/migration.sql",
+      "sha256": "156E178446EA3868F9A58B31B76DB127ED8935AAA75D74884068FAF622D35D38",
+      "unchanged": true
+    },
+    {
+      "path": "apps/api/prisma/migrations/202611020008_shuttle_end_to_end/migration.sql",
+      "sha256": "58281D57EFFA648614BF22D6DD3FBD794CF430DBC96C08C39A2FA03C7E7729D4",
+      "unchanged": true
+    },
+    {
+      "path": "apps/api/prisma/migrations/202611040009_shuttle_active_subscription_uniqueness/migration.sql",
+      "sha256": "F0F9E7879D2FE92E931BD86FA33AA752CE3CFBE30B822EF0C99B5E0C1F285E88",
+      "unchanged": true
+    },
+    {
+      "path": "apps/api/prisma/migrations/202611080010_shuttle_financial_lifecycle/migration.sql",
+      "sha256": "C23F9AF8876580485A560B242EEE0D36D3F11264703ED1C1D8503B8650B9AD05",
+      "unchanged": true
+    },
+    {
+      "path": "apps/api/prisma/migrations/202611090011_shuttle_financial_tenant_integrity/migration.sql",
+      "sha256": "78578D288C141414552CF230A8D0470F56036862FAE121F68DD30411C345BECA",
+      "unchanged": true
+    },
+    {
+      "path": "apps/api/prisma/migrations/202611170012_operational_activities/migration.sql",
+      "sha256": "A88A97C044062D34E92CA83A340ED6A4F2A75BE77985FC2BC5212E54DAE57BF4",
+      "unchanged": true
+    },
+    {
+      "path": "apps/api/prisma/migrations/202611200013_catering_vendor_fees/migration.sql",
+      "sha256": "78D720CB8BD31ECA28AECCD3D6A3FA4811028067786EC36F55980B1DE2CA10B1",
+      "unchanged": true
+    },
+    {
+      "path": "apps/api/prisma/migrations/202611200014_funding_categories_ledger/migration.sql",
+      "sha256": "B2D476CF26441A2AD7C8F236C6EE5180D7FB2B287689798856686E8D35970DA9",
+      "unchanged": true
+    },
+    {
+      "path": "apps/api/prisma/migrations/202611200015_financing_procurement/migration.sql",
+      "sha256": "7882694C53743A2EA864D55E6A3DCEC0DE49C34BC3D552C184B70BD9EEBD888E",
+      "unchanged": true
+    },
+    {
+      "path": "apps/api/prisma/migrations/202611200016_backup_catalogue/migration.sql",
+      "sha256": "197C0EC8346B75622FF749093EFD156791E6AE9504739E5FFFB692C742278F7E",
+      "unchanged": true
+    }
+  ],
+  "tests": {
+    "powershell": "7.7.0",
+    "legacyRegression": 33,
+    "fixedRegression": 33,
+    "streamRegression": 13,
+    "actualApply": "NOT_RUN",
+    "preflight": "READ_ONLY_PASS"
+  }
+}

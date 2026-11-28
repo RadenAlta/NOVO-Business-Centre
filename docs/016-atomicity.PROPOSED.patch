@@ -1,0 +1,13 @@
+--- a/apps/api/prisma/migrations/202611200016_backup_catalogue/migration.sql
++++ b/apps/api/prisma/migrations/202611200016_backup_catalogue/migration.sql
+@@ -1,4 +1,5 @@
+ -- Additive FR-014 catalogue only. This migration is not applied in feature delivery.
++BEGIN;
+ CREATE TABLE "BackupJob" (
+  "id" TEXT NOT NULL, "tenantId" TEXT NOT NULL, "requestedById" TEXT NOT NULL,
+  "reference" TEXT NOT NULL, "status" TEXT NOT NULL DEFAULT 'REQUESTED', "receipt" JSONB,
+@@ -16,3 +17,4 @@
+ CREATE UNIQUE INDEX "BackupJob_tenantId_reference_key" ON "BackupJob"("tenantId","reference");
+ -- System-wide capture, not a tenant export. Crash-stale RUNNING jobs block new captures.
+ CREATE UNIQUE INDEX "BackupJob_one_active_capture" ON "BackupJob"((true)) WHERE "status" IN ('REQUESTED','RUNNING');
++COMMIT;

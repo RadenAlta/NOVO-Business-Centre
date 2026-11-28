@@ -1,0 +1,14 @@
+.reporting { display: grid; gap: 1.2rem; }
+.reporting-field { display: grid; gap: .4rem; }
+.reporting-filters { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem; }
+.reporting-metrics { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,14rem),1fr)); gap: 1rem; }
+.reporting-metrics dd { margin: .5rem 0; font-weight: 700; }
+.reporting-metrics > div { padding: 1rem; border: 1px solid #cbd5e1; border-radius: .5rem; }
+.reporting-table { overflow: auto; max-inline-size: 100%; max-block-size: min(600px,75vh); container-type: inline-size; }
+.reporting table { width: 100%; border-collapse: separate; border-spacing: 0; }
+.reporting :is(th,td) { padding: .75rem; text-align: start; border-block-end: 1px solid #cbd5e1; white-space: nowrap; }
+.reporting thead { position: sticky; inset-block-start: 0; z-index: 2; background: #fff; }
+.reporting tbody th { position: sticky; inset-inline-start: 0; z-index: 1; background: #fff; max-inline-size: 20rem; overflow-wrap: anywhere; white-space: normal; }
+.reporting :is(input,select,button,[role=region]):focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+.reporting input:user-invalid { border: 2px solid #b42318; }
+@container (width < 600px) { .reporting :is(th,td) { padding: .65rem .5rem; } }
